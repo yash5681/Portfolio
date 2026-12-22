@@ -34,7 +34,7 @@ const PORTFOLIO_CONFIG = {
       github: "https://github.com/yash5681",
       githubUsername: "yash5681",
       linkedin: "https://www.linkedin.com/in/yash-prajapati-40a936351",
-      resumeFile: "assets/docs/resume.pdf"
+      resumeFile: "assets/docs/resume.pdf?v=20261222"
     },
 
     stats: {

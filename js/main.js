@@ -314,7 +314,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (resumeModal) {
       const frame = resumeModal.querySelector('.resume-viewer-frame');
       if (frame && (!frame.getAttribute('src') || frame.getAttribute('src') === '')) {
-        frame.setAttribute('src', 'assets/docs/resume.pdf#view=FitH');
+        frame.setAttribute('src', 'assets/docs/resume.pdf?v=20261222#view=FitH');
       }
       resumeModal.classList.add('open');
       document.body.style.overflow = 'hidden';
