@@ -1933,6 +1933,7 @@ body.sound-off .sound-icon-off {
 .project-actions {
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
   gap: 0.85rem;
   margin-top: auto;
 }

@@ -245,6 +245,16 @@ document.addEventListener('DOMContentLoaded', () => {
     const liveBtn = document.getElementById('modal-project-live');
     if (liveBtn) liveBtn.href = project.liveUrl;
 
+    const githubBtn = document.getElementById('modal-project-github');
+    if (githubBtn) {
+      if (project.githubUrl) {
+        githubBtn.href = project.githubUrl;
+        githubBtn.style.display = '';
+      } else {
+        githubBtn.style.display = 'none';
+      }
+    }
+
     const highlightsList = document.getElementById('modal-project-highlights');
     if (highlightsList) {
       highlightsList.innerHTML = '';
@@ -495,8 +505,8 @@ document.addEventListener('DOMContentLoaded', () => {
       case 'demo-careerhub':
         window.open('https://careerhub-yash.onrender.com', '_blank', 'noopener,noreferrer');
         break;
-      case 'demo-eshopping':
-        window.open('https://yash-eshopping.onrender.com', '_blank', 'noopener,noreferrer');
+      case 'demo-shopnex':
+        window.open('https://shopnex-ecommerce-c8bj.onrender.com/', '_blank', 'noopener,noreferrer');
         break;
       case 'copy-email':
         navigator.clipboard.writeText('pyash7571@gmail.com');

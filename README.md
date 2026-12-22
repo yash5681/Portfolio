@@ -18,15 +18,17 @@ Designed with a **Dark Futuristic Luxury** aesthetic, interactive **Three.js 3D 
 - **WhatsApp**: [+91 9023433407](https://wa.me/919023433407)
 
 ### Verified Production Projects
-1. **JOB PORTAL / CareerHub**
+1. **CareerHub – Job Portal**
    - **Live Production URL**: [https://careerhub-yash.onrender.com](https://careerhub-yash.onrender.com)
-   - **Stack**: Python, Django, JavaScript, PostgreSQL, Render
-   - **Features**: Role-based candidate & recruiter workflows, dynamic job filtering, relational schema design, live cloud hosting.
+   - **GitHub Repository**: [https://github.com/yash5681/CareerHub](https://github.com/yash5681/CareerHub)
+   - **Stack**: Python, Django 5.2, PostgreSQL, Bootstrap 5, JavaScript, Razorpay, Render
+   - **Features**: Job Seeker, Employer & Admin dashboards, job search with filters, resume upload & builder, application tracking, interview scheduling, Razorpay payments (test mode), messaging, EN/HI/GU support, and automated tests.
 
-2. **E-SHOPPING / E-Commerce**
-   - **Live Production URL**: [https://yash-eshopping.onrender.com](https://yash-eshopping.onrender.com)
-   - **Stack**: Python, Django, JavaScript, MySQL, Render
-   - **Features**: Structured product catalog, category navigation, shopping cart state management, user authentication.
+2. **SHOPNEX – E-Commerce Platform**
+   - **Live Production URL**: [https://shopnex-ecommerce-c8bj.onrender.com/](https://shopnex-ecommerce-c8bj.onrender.com/)
+   - **GitHub Repository**: [https://github.com/yash5681/shopnex-ecommerce](https://github.com/yash5681/shopnex-ecommerce)
+   - **Stack**: Python, Django 5.2, PostgreSQL, Bootstrap 5, Razorpay, Render
+   - **Features**: Django store for Fashion, Electronics, Shoes & Accessories with live AJAX search, cart, wishlist, promo coupons, reviews, order tracking, invoice view, Razorpay & Cash on Delivery payments, custom staff Admin Dashboard, and 20 automated tests.
 
 ---
 
@@ -99,7 +101,7 @@ d:\Portfolio/
     ├── images/
     │   ├── og-preview.svg       # Social media sharing preview card
     │   ├── careerhub-mockup.svg # High-res dark UI mockup for CareerHub
-    │   └── eshopping-mockup.svg # High-res dark UI mockup for E-Shopping
+    │   └── shopnex-mockup.svg   # High-res dark UI mockup for SHOPNEX
     └── docs/
         ├── resume.pdf           # Resume PDF file
         └── README_RESUME.txt    # Instructions on updating resume.pdf

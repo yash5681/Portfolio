@@ -12,9 +12,9 @@ const PORTFOLIO_CONFIG = {
     shortName: "Yash Prajapati",
     monogram: "YP",
     title: "Full Stack Developer",
-    subtitle: "BCA Student • Aspiring Web Developer",
+    subtitle: "Python & Django Developer • BCA Student",
     tagline: "Building a foundation in technology. A dedicated learner ready to contribute & grow.",
-    careerObjective: "BCA student with hands-on knowledge of HTML, CSS, JavaScript, Python and Django, seeking an entry-level web development role to build real-world projects and keep growing as a developer.",
+    careerObjective: "BCA student and Python/Django developer who has built and deployed two full-stack web applications. Seeking an entry-level web development role to build real-world products and keep growing. Building a foundation in technology. A dedicated learner ready to contribute & grow.",
     location: "At & Po - Chandarani, Ta-Himatnagar, Dist-S.K, 383001, Gujarat, India",
     shortLocation: "Himmatnagar, Gujarat, India",
     email: "pyash7571@gmail.com",
@@ -45,10 +45,9 @@ const PORTFOLIO_CONFIG = {
     },
 
     coreStrengths: [
-      "Built and deployed 2 full web applications live on the internet",
-      "Quick learner with strong adaptability",
-      "Positive attitude, team-oriented and disciplined approach",
-      "Eager to take on new challenges"
+      "Built and deployed 2 full-stack Django web applications live on Render",
+      "Wrote automated tests to verify key features such as applications and payments",
+      "Quick learner, disciplined and team-oriented"
     ]
   },
 
@@ -59,63 +58,60 @@ const PORTFOLIO_CONFIG = {
       shortName: "CareerHub",
       category: "Full Stack Web Application",
       liveUrl: "https://careerhub-yash.onrender.com",
-      githubUrl: "https://github.com/yash5681",
+      githubUrl: "https://github.com/yash5681/CareerHub",
       image: "assets/images/careerhub-mockup.svg",
       featured: true,
       badge: "LIVE DEMO",
       status: "Production on Render",
-      summary: "Web-based job portal application, deployed live and accessible online. Engineered with Python and Django on Render cloud infrastructure.",
-      description: "CareerHub is a full-featured web portal designed to streamline job search and candidate applications. Developed with Python and Django on the backend, it features relational data models for job openings, company details, dynamic filters, and clean client-side usability across mobile and desktop devices.",
+      summary: "Full-stack job portal with separate Job Seeker, Employer and Admin dashboards, deployed live on Render.",
+      description: "CareerHub is a full-stack job portal with separate Job Seeker, Employer and Admin dashboards. It includes job search with filters, resume upload and builder, application tracking, interview scheduling, Razorpay payments (test mode), messaging, and English / Hindi / Gujarati support, backed by automated tests.",
       techStack: [
         { name: "Python", icon: "assets/icons/tech/python.svg" },
-        { name: "Django", icon: "assets/icons/tech/django.svg" },
-        { name: "OOP", icon: "assets/icons/tech/python.svg" },
-        { name: "JavaScript", icon: "assets/icons/tech/javascript.svg" },
-        { name: "HTML5", icon: "assets/icons/tech/html5.svg" },
-        { name: "CSS3", icon: "assets/icons/tech/css3.svg" },
+        { name: "Django 5.2", icon: "assets/icons/tech/django.svg" },
         { name: "PostgreSQL", icon: "assets/icons/tech/postgresql.svg" },
+        { name: "Bootstrap 5", icon: "assets/icons/tech/bootstrap.svg" },
+        { name: "JavaScript", icon: "assets/icons/tech/javascript.svg" },
+        { name: "Razorpay", icon: "assets/icons/tech/razorpay.svg" },
         { name: "Render", icon: "assets/icons/tech/render.svg" }
       ],
       highlights: [
-        "Built and deployed live on Render cloud services",
-        "Backend architecture powered by Python & Django MVT pattern",
-        "Role-oriented workflows for candidates and recruiters",
-        "Dynamic job search and category-specific filtering mechanisms",
-        "Secure user authentication and relational database schema design"
+        "Full-stack job portal with separate Job Seeker, Employer and Admin dashboards",
+        "Job search with filters, resume upload and builder, application tracking and interview scheduling",
+        "Razorpay payments (test mode), messaging and English / Hindi / Gujarati support",
+        "Wrote automated tests for registration, search, applications and payment verification",
+        "Live production deployment on Render"
       ],
-      architectureNotes: "Django MVT architecture with relational database models, server-side template rendering, custom form validation, and production WSGI deployment on Render."
+      architectureNotes: "Django 5.2 MVT architecture with PostgreSQL, Bootstrap 5, JavaScript, Razorpay payment verification (test mode), automated test coverage, and live deployment on Render."
     },
     {
-      id: "eshopping",
-      name: "E-Shopping – E-Commerce Website",
-      shortName: "E-Shopping",
-      category: "Full Stack E-Commerce",
-      liveUrl: "https://yash-eshopping.onrender.com",
-      githubUrl: "https://github.com/yash5681",
-      image: "assets/images/eshopping-mockup.svg",
+      id: "shopnex",
+      name: "SHOPNEX – E-Commerce Platform",
+      shortName: "SHOPNEX",
+      category: "Full Stack E-Commerce Platform",
+      liveUrl: "https://shopnex-ecommerce-c8bj.onrender.com/",
+      githubUrl: "https://github.com/yash5681/shopnex-ecommerce",
+      image: "assets/images/shopnex-mockup.svg",
       featured: true,
       badge: "LIVE DEMO",
       status: "Production on Render",
-      summary: "Online shopping web application, deployed live and accessible online. Powered by Python, Django, database integration, and responsive storefront styling.",
-      description: "E-Shopping is an end-to-end e-commerce web platform designed to provide a smooth online retail experience. Powered by Python and Django, the system manages product catalogs, user accounts, shopping cart sessions, and responsive interfaces optimized for both mobile and desktop shoppers.",
+      summary: "Django store for Fashion, Electronics, Shoes and Accessories with live AJAX search, Razorpay & COD checkout, and a custom staff Admin Dashboard.",
+      description: "SHOPNEX is a full-stack Django e-commerce store for Fashion, Electronics, Shoes and Accessories with live AJAX search. It supports cart, wishlist, promo coupons, product reviews, order tracking, invoice view, Razorpay payments and Cash on Delivery, a custom staff Admin Dashboard, and 20 automated tests covering auth, cart, orders, payments and permissions.",
       techStack: [
         { name: "Python", icon: "assets/icons/tech/python.svg" },
-        { name: "Django", icon: "assets/icons/tech/django.svg" },
-        { name: "JavaScript", icon: "assets/icons/tech/javascript.svg" },
-        { name: "HTML5", icon: "assets/icons/tech/html5.svg" },
-        { name: "CSS3", icon: "assets/icons/tech/css3.svg" },
-        { name: "Bootstrap", icon: "assets/icons/tech/bootstrap.svg" },
-        { name: "MySQL", icon: "assets/icons/tech/mysql.svg" },
+        { name: "Django 5.2", icon: "assets/icons/tech/django.svg" },
+        { name: "PostgreSQL", icon: "assets/icons/tech/postgresql.svg" },
+        { name: "Bootstrap 5", icon: "assets/icons/tech/bootstrap.svg" },
+        { name: "Razorpay", icon: "assets/icons/tech/razorpay.svg" },
         { name: "Render", icon: "assets/icons/tech/render.svg" }
       ],
       highlights: [
-        "Built and deployed live on Render cloud services",
-        "Scalable product management and inventory catalog backend in Django",
-        "Session-based interactive shopping cart and checkout workflow",
-        "User registration, authentication, and personalized profile state",
-        "Mobile-first responsive storefront styling with modern UI components"
+        "Django store for Fashion, Electronics, Shoes and Accessories with live AJAX search",
+        "Cart, wishlist, promo coupons, product reviews, order tracking and invoice view",
+        "Razorpay payments and Cash on Delivery, plus a custom staff Admin Dashboard",
+        "Wrote 20 automated tests covering auth, cart, orders, payments and permissions",
+        "Live production deployment on Render"
       ],
-      architectureNotes: "Django backend with relational product and order models, responsive CSS grid/flexbox front-end, session management for active carts, and cloud hosting on Render."
+      architectureNotes: "Django 5.2 backend with PostgreSQL, Bootstrap 5 storefront, live AJAX search, Razorpay & COD checkout, custom staff Admin Dashboard, 20 automated tests, and live deployment on Render."
     }
   ],
 
@@ -184,7 +180,7 @@ const PORTFOLIO_CONFIG = {
       period: "2024 – Present",
       status: "Currently Pursuing",
       highlights: [
-        "Hands-on full stack project development (CareerHub & E-Shopping)",
+        "Hands-on full stack project development (CareerHub & SHOPNEX)",
         "Focus: Web Development, Python, Django, Databases & Algorithms",
         "Academic & practical software engineering coursework"
       ]
