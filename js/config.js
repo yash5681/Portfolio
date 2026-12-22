@@ -53,6 +53,36 @@ const PORTFOLIO_CONFIG = {
 
   projects: [
     {
+      id: "shopnex",
+      name: "SHOPNEX – E-Commerce Platform",
+      shortName: "SHOPNEX",
+      category: "Full Stack E-Commerce Platform",
+      liveUrl: "https://shopnex-ecommerce-c8bj.onrender.com/",
+      githubUrl: "https://github.com/yash5681/shopnex-ecommerce",
+      image: "assets/images/shopnex-mockup.svg",
+      featured: true,
+      badge: "LIVE DEMO",
+      status: "Production on Render",
+      summary: "Django store for Fashion, Electronics, Shoes and Accessories with live AJAX search, Razorpay & COD checkout, and a custom staff Admin Dashboard.",
+      description: "SHOPNEX is a full-stack Django e-commerce store for Fashion, Electronics, Shoes and Accessories with live AJAX search. It supports cart, wishlist, promo coupons, product reviews, order tracking, invoice view, Razorpay payments and Cash on Delivery, a custom staff Admin Dashboard, and 20 automated tests covering auth, cart, orders, payments and permissions.",
+      techStack: [
+        { name: "Python", icon: "assets/icons/tech/python.svg" },
+        { name: "Django 5.2", icon: "assets/icons/tech/django.svg" },
+        { name: "PostgreSQL", icon: "assets/icons/tech/postgresql.svg" },
+        { name: "Bootstrap 5", icon: "assets/icons/tech/bootstrap.svg" },
+        { name: "Razorpay", icon: "assets/icons/tech/razorpay.svg" },
+        { name: "Render", icon: "assets/icons/tech/render.svg" }
+      ],
+      highlights: [
+        "Django store for Fashion, Electronics, Shoes and Accessories with live AJAX search",
+        "Cart, wishlist, promo coupons, product reviews, order tracking and invoice view",
+        "Razorpay payments and Cash on Delivery, plus a custom staff Admin Dashboard",
+        "Wrote 20 automated tests covering auth, cart, orders, payments and permissions",
+        "Live production deployment on Render"
+      ],
+      architectureNotes: "Django 5.2 backend with PostgreSQL, Bootstrap 5 storefront, live AJAX search, Razorpay & COD checkout, custom staff Admin Dashboard, 20 automated tests, and live deployment on Render."
+    },
+    {
       id: "careerhub",
       name: "CareerHub – Job Portal",
       shortName: "CareerHub",
@@ -82,36 +112,6 @@ const PORTFOLIO_CONFIG = {
         "Live production deployment on Render"
       ],
       architectureNotes: "Django 5.2 MVT architecture with PostgreSQL, Bootstrap 5, JavaScript, Razorpay payment verification (test mode), automated test coverage, and live deployment on Render."
-    },
-    {
-      id: "shopnex",
-      name: "SHOPNEX – E-Commerce Platform",
-      shortName: "SHOPNEX",
-      category: "Full Stack E-Commerce Platform",
-      liveUrl: "https://shopnex-ecommerce-c8bj.onrender.com/",
-      githubUrl: "https://github.com/yash5681/shopnex-ecommerce",
-      image: "assets/images/shopnex-mockup.svg",
-      featured: true,
-      badge: "LIVE DEMO",
-      status: "Production on Render",
-      summary: "Django store for Fashion, Electronics, Shoes and Accessories with live AJAX search, Razorpay & COD checkout, and a custom staff Admin Dashboard.",
-      description: "SHOPNEX is a full-stack Django e-commerce store for Fashion, Electronics, Shoes and Accessories with live AJAX search. It supports cart, wishlist, promo coupons, product reviews, order tracking, invoice view, Razorpay payments and Cash on Delivery, a custom staff Admin Dashboard, and 20 automated tests covering auth, cart, orders, payments and permissions.",
-      techStack: [
-        { name: "Python", icon: "assets/icons/tech/python.svg" },
-        { name: "Django 5.2", icon: "assets/icons/tech/django.svg" },
-        { name: "PostgreSQL", icon: "assets/icons/tech/postgresql.svg" },
-        { name: "Bootstrap 5", icon: "assets/icons/tech/bootstrap.svg" },
-        { name: "Razorpay", icon: "assets/icons/tech/razorpay.svg" },
-        { name: "Render", icon: "assets/icons/tech/render.svg" }
-      ],
-      highlights: [
-        "Django store for Fashion, Electronics, Shoes and Accessories with live AJAX search",
-        "Cart, wishlist, promo coupons, product reviews, order tracking and invoice view",
-        "Razorpay payments and Cash on Delivery, plus a custom staff Admin Dashboard",
-        "Wrote 20 automated tests covering auth, cart, orders, payments and permissions",
-        "Live production deployment on Render"
-      ],
-      architectureNotes: "Django 5.2 backend with PostgreSQL, Bootstrap 5 storefront, live AJAX search, Razorpay & COD checkout, custom staff Admin Dashboard, 20 automated tests, and live deployment on Render."
     }
   ],
 
